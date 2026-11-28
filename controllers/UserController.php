@@ -657,7 +657,7 @@ class UserController
     {
         if (!isset($_SESSION['user'])) {
             session_destroy();
-            header('Location: ../views/php/login.php');
+            header('Location: login.php');
             exit();
         }
     }
